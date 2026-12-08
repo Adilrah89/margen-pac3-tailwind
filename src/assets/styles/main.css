@@ -1,0 +1,26 @@
+@import "tailwindcss" source(none);
+@source "../../";
+
+@theme {
+  --color-papel: #faf7ee;
+  --color-tinta: #23223b;
+  --color-lacre: #a53824;
+  --color-regla: #cec8bc;
+  --color-cartel: #ece7d8;
+  --color-ficha: #f1eddf;
+  --font-sans: Arial, Helvetica, sans-serif;
+  --font-serif: Georgia, "Times New Roman", serif;
+}
+@layer base {
+  body { @apply bg-papel font-sans text-tinta leading-normal; }
+  h1, h2, h3 { @apply font-serif font-medium; }
+  h1 { @apply text-[clamp(3.4rem,7.8vw,7rem)] leading-[.96] tracking-[-.055em]; }
+  h2 { @apply text-[clamp(2.1rem,4.8vw,4rem)] leading-[1.05] tracking-[-.055em]; }
+  :focus-visible { @apply outline-[3px] outline-offset-[3px] outline-[#1d5795]; }
+}
+@layer components {
+  .marco { @apply mx-auto w-[calc(100%-2rem)] max-w-6xl; }
+  .rotulo { @apply text-sm leading-[1.45] font-[650] tracking-[.065em] uppercase; }
+  .marca { @apply font-serif text-[2.4rem] leading-none font-bold tracking-[-.085em]; }
+  .enlace-menu { @apply py-[.4rem] text-[.97rem] decoration-lacre decoration-2 underline-offset-[.42em] hover:underline aria-[current=page]:underline; }
+}
