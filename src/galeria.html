@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dos herramientas de escritura, vistas de cerca. Una galería fotográfica de Margen.">
+  <title>Objetos de escritura · Margen</title>
+  <link rel="stylesheet" href="assets/styles/main.css">
+</head>
+<body>
+  <a class="absolute left-4 top-0 -translate-y-[140%] bg-white p-3 focus:translate-y-0" href="#contenido">Saltar al contenido</a>
+  <header class="marco flex items-center justify-between border-b border-regla py-5">
+    <a class="marca" href="index.html">margen<span class="text-lacre">.</span></a>
+    <a class="enlace-menu" href="index.html">Volver a las jornadas</a>
+  </header>
+  <main id="contenido" tabindex="-1" class="marco pb-12">
+    <h1 class="max-w-4xl py-10 md:py-16">Objetos de <em class="text-lacre">escritura.</em></h1>
+    <figure class="grid items-end gap-x-10 gap-y-4 md:grid-cols-[2fr_1fr]">
+      <img class="aspect-[3/2] w-full object-cover" src="assets/images/teclas.jpg" alt="Teclas redondas y piezas metálicas de una máquina de escribir.">
+      <figcaption class="border-t border-tinta pt-3">
+        <h2 class="mb-3 text-4xl">La máquina</h2>
+        <p class="max-w-prose">En el teclado todavía se distinguen las letras. Para corregir una línea había que volver sobre el papel.</p>
+        <p class="mt-4 text-sm">Fotografía de Tom Nazaret</p>
+      </figcaption>
+    </figure>
+    <figure class="mt-12 grid items-end gap-x-10 gap-y-4 md:ml-auto md:w-3/4 md:grid-cols-[1.4fr_1fr]">
+      <img class="aspect-[3/2] w-full object-cover" src="assets/images/pluma.jpg" alt="Pluma estilográfica y tintero sobre un cuaderno." loading="lazy">
+      <figcaption class="border-t border-tinta pt-3">
+        <h2 class="mb-3 text-4xl">La pluma</h2>
+        <p class="max-w-prose">La tinta deja una pequeña pausa al final del trazo. En el cuaderno se ve hasta dónde llegó la mano.</p>
+        <p class="mt-4 text-sm">Fotografía de atelierbyvineeth</p>
+      </figcaption>
+    </figure>
+  </main>
+  <include src="./views/footer.html"></include>
+</body>
+</html>

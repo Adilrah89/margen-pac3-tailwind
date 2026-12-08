@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Seis voces de las jornadas Margen y sus horarios.">
+  <title>Ponentes · Margen</title>
+  <link rel="stylesheet" href="assets/styles/main.css">
+</head>
+<body>
+<include src="./views/header.html">
+{
+  "portada": "false",
+  "ponentes": "page"
+}
+</include>
+<main id="contenido" tabindex="-1" class="marco">
+  <header class="max-w-3xl pt-[clamp(3rem,7vw,6rem)] pb-[2.2rem]">
+    <p class="rotulo">Las voces de las jornadas</p>
+    <h1 class="mt-3 mb-[1.15rem]">Ponentes<span class="text-lacre">.</span></h1>
+    <p class="max-w-[40rem] text-[1.2rem]">Seis formas de enfrentarse a una página. Aquí puedes elegir con quién empezar el fin de semana.</p>
+  </header>
+  <ul class="flex flex-wrap gap-6">
+<include src="./views/ponente.html">
+{
+  "iniciales": "IS",
+  "tema": "Narrativa breve",
+  "nombre": "Inés Soler",
+  "bio": "Colecciona objetos de mercadillo para inventarles un pasado. Su charla empieza con una llave que ya no abre ninguna puerta.",
+  "hora": "Sáb. 19 · 10.00",
+  "color": "bg-[#292740]"
+}
+</include>
+<include src="./views/ponente.html">
+{
+  "iniciales": "BS",
+  "tema": "Voz narrativa",
+  "nombre": "Biel Serra",
+  "bio": "Trabaja el punto de vista a partir de conversaciones oídas en la calle. En su taller, una discusión cambia según quién la cuenta.",
+  "hora": "Sáb. 19 · 12.00",
+  "color": "bg-[#8b3526]"
+}
+</include>
+<include src="./views/ponente.html">
+{
+  "iniciales": "MR",
+  "tema": "Microrrelato",
+  "nombre": "Mara Ríos",
+  "bio": "Escribe cuentos que suele probar con tres finales distintos. Trae un ejercicio para descubrir en qué frase conviene detenerse.",
+  "hora": "Sáb. 19 · 17.00",
+  "color": "bg-[#385244]"
+}
+</include>
+<include src="./views/ponente.html">
+{
+  "iniciales": "NG",
+  "tema": "Edición",
+  "nombre": "Nora Gil",
+  "bio": "Edita leyendo con lápiz y en voz alta. Propone intercambiar borradores y señalar el primer punto en que se pierde el hilo.",
+  "hora": "Dom. 20 · 10.30",
+  "color": "bg-[#292740]"
+}
+</include>
+<include src="./views/ponente.html">
+{
+  "iniciales": "AC",
+  "tema": "Lectura oral",
+  "nombre": "Álex Costa",
+  "bio": "Viene del teatro de pequeño formato. En la lectura del domingo hará sonar el mismo párrafo con dos respiraciones distintas.",
+  "hora": "Dom. 20 · 12.30",
+  "color": "bg-[#8b3526]"
+}
+</include>
+<include src="./views/ponente.html">
+{
+  "iniciales": "IV",
+  "tema": "Poesía",
+  "nombre": "Iria Vela",
+  "bio": "Graba sonidos de barrio para componer poemas. Comparte sesión con Álex para trabajar las pausas que un texto deja en el aire.",
+  "hora": "Dom. 20 · 12.30",
+  "color": "bg-[#385244]"
+}
+</include>
+</ul>
+</main>
+<include src="./views/footer.html"></include>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="El programa de Margen, unas jornadas de escritura y microrrelato en Barcelona.">
+  <title>Jornadas de escritura · Margen</title>
+  <link rel="stylesheet" href="assets/styles/main.css">
+</head>
+<body>
+<include src="./views/header.html">
+{
+  "portada": "page",
+  "ponentes": "false"
+}
+</include>
+<main id="contenido" tabindex="-1" class="marco">
+<include src="./views/cartel.html"></include>
+<section id="programa" class="@container my-12" aria-labelledby="titulo-programa">
+  <p class="rotulo">Sala del Patio · Entrada libre</p>
+  <h2 id="titulo-programa">El programa</h2>
+  <div class="mt-6 grid gap-x-11 gap-y-4 @min-[42rem]:grid-cols-2">
+<section>
+<h3 class="border-t-2 border-tinta pt-[.7rem] text-[1.6rem]">Sábado 19</h3>
+<dl class="mt-2 grid grid-cols-[auto_1fr]">
+<include src="./views/sesion.html">
+{
+  "hora": "10.00",
+  "titulo": "El objeto que abre la historia",
+  "detalle": "Charla con Inés Soler"
+}
+</include>
+<include src="./views/sesion.html">
+{
+  "hora": "12.00",
+  "titulo": "Una voz prestada",
+  "detalle": "Taller con Biel Serra"
+}
+</include>
+<include src="./views/sesion.html">
+{
+  "hora": "17.00",
+  "titulo": "La última línea",
+  "detalle": "Laboratorio con Mara Ríos"
+}
+</include>
+</dl>
+</section>
+<section>
+<h3 class="border-t-2 border-tinta pt-[.7rem] text-[1.6rem]">Domingo 20</h3>
+<dl class="mt-2 grid grid-cols-[auto_1fr]">
+<include src="./views/sesion.html">
+{
+  "hora": "10.30",
+  "titulo": "Leer entre tachones",
+  "detalle": "Edición con Nora Gil"
+}
+</include>
+<include src="./views/sesion.html">
+{
+  "hora": "12.30",
+  "titulo": "Escribir de oído",
+  "detalle": "Lectura con Álex Costa e Iria Vela"
+}
+</include>
+<include src="./views/sesion.html">
+{
+  "hora": "17.00",
+  "titulo": "Lectura de los relatos finalistas",
+  "detalle": "Sesión abierta al público"
+}
+</include>
+</dl>
+</section>
+</div>
+</section>
+</main>
+<include src="./views/footer.html"></include>
+</body>
+</html>
